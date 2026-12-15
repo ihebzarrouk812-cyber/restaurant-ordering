@@ -24,7 +24,7 @@ export default function Header() {
     <header className={`header ${scrolled ? 'is-scrolled' : ''}`}>
       <div className="container header__inner">
         <a href="#top" className="brand" aria-label={`${RESTAURANT.name}, retour en haut de page`}>
-          <span className="brand__mark">G</span>
+          <span className="brand__mark">É</span>
           <span className="brand__text">
             <strong>{RESTAURANT.name}</strong>
             <small>{RESTAURANT.tagline} · {RESTAURANT.city}</small>
